@@ -29,9 +29,19 @@ As you can change the date of the picture in Shotwell and reorganize the events,
 ## How to run this script
 
 This is a python3 script written for ubuntu.
+Just run
+
+    $python3 Shotwell-event2folder.py
+
+The software will create the folder that are needed on the target library folder.
+It also generates a log file on the same folder from where it is run.
 
 ## The configuration file.
 The first time the software is run, it creates a config file at your user directory called ~/.Shotwell-event2folder/Shotevent2folder_cfg.py  
 
 open it and configure by your needs.
+
+
+
+
 
