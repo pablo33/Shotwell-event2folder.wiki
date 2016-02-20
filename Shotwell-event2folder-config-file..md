@@ -1,3 +1,13 @@
+## Config file
+
+The first time the software is run, it creates a config file at your user folder. It is a python3 file, see the syntax. 
+
+this file is located at: /home/youruser/.Shotwell-event2folder
+
+This software do not permit command line input, you must define your variables in this config file.
+
+
+
 **librarymainpath** = "/home/user/some where/"  # "The main path where the pictures are going to be sent"
 
 **dummy** = False # Dummy mode. Changing it to True will not perform any changes to DB or File structure 
