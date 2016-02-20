@@ -16,6 +16,22 @@ If you like Shotwell to manage your files but you want to move your library and 
 
 ## What does this script does?
 
-This script reorganize your Shotwell library on a folder oriented structure as events.
-A 
+This script basically reorganize your Shotwell library on a folder oriented structure.  
+It gets your pictures and create a folder structure using your events.  
+"../YEAR/eventdate - eventname/fulldate Picturename.jpg"  
+
+As an extra, you can define a portion of pictures and store them to another place. I use this feature to keep on a Dropbox folder the last 2Gb on Data in pictures on the cloud.
+
+As an option, it can add a starting fulldate identifier on the picture-name, so if you edit this picture, you won't loose the timestamp.
+
+As you can change the date of the picture in Shotwell and reorganize the events, by running this script, the folder event's structure will get also reorganized and the full date identifiers at the start of the files will be renamed.
+
+## How to run this script
+
+This is a python3 script written for ubuntu.
+
+## The configuration file.
+The first time the software is run, it creates a config file at your user directory called ~/.Shotwell-event2folder/Shotevent2folder_cfg.py  
+
+open it and configure by your needs.
 
