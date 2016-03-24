@@ -45,3 +45,6 @@ It also generates a log file on the same folder from where it is run.
 The first time the software is run, it creates a config file at your user directory called ~/.Shotwell-event2folder/Shotevent2folder_cfg.py  
 
 open and configure it by your needs.
+
+If you have old scanned photographs but without EXIF data, you can use Photodeliver to extract a date identifier from the filename or its path and store it as EXIF metadata before importing the collection in Shotwell.  
+[https://github.com/pablo33/PHotodeliver](https://github.com/pablo33/PHotodeliver)
