@@ -20,3 +20,5 @@ This software do not permit command line input, you must define your variables i
 **mostrecentkbs** = 1500000000  # 1500000000 is 1,5Gb  # Amount of max bytes to send to the most recent picture path as destination. Set 0 if you do not want to send any pictures there and send all the pictures to the librarymainpath.
 
 **importtitlefromfilenames** = True  # Get a title from the filename and set it as title in the database. It only imports titles if the photo title at the Database is empty. The script discards useless data, such dates, titles made only by numbers.
+
+**inserttitlesinfiles** = True  # Insert titles in files as metadata, you can insert or update your files with the database titles. This can be useful if you imported titles from filenames, keep in mind that "importtitlefromfilenames" only updates the title in the Shotwell database, but not on inmage's file metadata.
