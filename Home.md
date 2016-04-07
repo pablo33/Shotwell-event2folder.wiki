@@ -14,7 +14,7 @@ I also wanted to have a little repository of the latest pictures on Dropbox, so 
 
 If you use Shotwell to manage your files and you want to move your library or keep a structured library in an event oriented way, this scrip is for you.
 
-## What does this script does?
+## What does this script do?
 
 This script basically reorganize your Shotwell library on a folder oriented structure.  
 It gets your pictures and create a folder structure using your events.
