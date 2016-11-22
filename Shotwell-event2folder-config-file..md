@@ -4,7 +4,7 @@ The first time the software is run, it creates a config file at your user folder
 
 this file is located at: /home/youruser/.Shotwell-event2folder
 
-This software do not permit command line input, you must define your variables in this config file.
+This software do not allow command line input, you must define your variables in this config file.
 
 
 **librarymainpath** = "/home/user/some where/"  # "The main path where the pictures are going to be sent".
@@ -17,8 +17,8 @@ This software do not permit command line input, you must define your variables i
 
 **librarymostrecentpath** =  "/home/user/Dropbox/or somewhere else/mostrecent"  # Path to send the most recent pictures. It is intended to have this path synced with Dropbox pej.
 
-**mostrecentkbs** = 1500000000  # 1500000000 is 1,5Gb  # Amount of max bytes to send to the most recent picture path as destination. Set 0 if you do not want to send any pictures there and send all the pictures to the librarymainpath.
+**mostrecentkbs** = 1500000000  # 1500000000 is 1,5Gb  # Amount of max bytes to send to the most recent picture path as destination. Set to 0 if you do not want to send any pictures there and send all the pictures to the librarymainpath.
 
-**importtitlefromfilenames** = True  # Get a title from the filename and set it as title in the database. It only imports titles if the photo title at the Database is empty. The script discards useless data, such dates, titles made only by numbers.
+**importtitlefromfilenames** = True  # Get a title from the filename and set it as title in the database. It only imports titles if the photo title at the Database is empty. The script discards useless data, such dates or titles made only by numbers.
 
-**inserttitlesinfiles** = True  # Insert titles in files as metadata, you can insert or update your files with the database titles. This can be useful if you imported titles from filenames, keep in mind that "importtitlefromfilenames" only updates the title in the Shotwell database, but not on inmage's file metadata.
+**inserttitlesinfiles** = True  # Insert titles in files as metadata, you can insert or update your files with the database titles. This can be useful if you imported titles from filenames, keep in mind that "importtitlefromfilenames" only updates the title in the Shotwell database, but not on image's file metadata. So this is a good choice if you want to extract the title from the filename and insert it as metadata.
