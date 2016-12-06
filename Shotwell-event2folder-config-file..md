@@ -1,24 +1,24 @@
 ## Config file
 
-The first time the software is run, it creates a config file at your user folder. It is a python3 file, see the syntax.
+When the script is run for the first time, it creates a config file at your user folder. It is a python3 file, see the syntax.
 
-this file is located at: /home/youruser/.Shotwell-event2folder
+This file is located at: /home/youruser/.Shotwell-event2folder
 
-This software do not allow command line input, you must define your variables in this config file.
+This script do not allow command line input, so you must define your preferences in this config file.
 
 
-**librarymainpath** = "/home/user/some where/"  # "The main path where the pictures are going to be sent".
+**librarymainpath** = "/home/user/some where/"  # "The main path where the pictures are going to be sent". It can be the actual Shotwell's main library, or it can not.
 
-**dummy** = False # Dummy mode. Changing it to True will not perform any changes to DB or File structure. Remember you must write "True", not "true". 
+**dummy** = False # Dummy mode. Changing it to True will not perform any changes to DB or File structure. Remember you must write "True", not "true". A log file will be generated. 
 
-**insertdateinfilename** = True  #  Filenames will be renamed with a starting full-date expression. "YYYYMMDD_HHMMSS the same name of the file.extension"
+**insertdateinfilename** = True  #  Filenames will be renamed with a starting full-date expression. "YYYYMMDD_HHMMSS plus the actual name of the file.extension"
 
-**clearfolders** = True  # Delete empty folders. As pictures are moved from one place to another, the empty folders will be deleted. Folders that remains with pictures or other files are not deleted. 
+**clearfolders** = True  # Delete empty folders. As pictures are moved from one place to another, the empty folders will be deleted. Folders that remains with pictures or other kind of files are not deleted. 
 
-**librarymostrecentpath** =  "/home/user/Dropbox/or somewhere else/mostrecent"  # Path to send the most recent pictures. It is intended to have this path synced with Dropbox pej.
+**librarymostrecentpath** =  "/home/user/Dropbox/mostrecent/ or somewhere else"  # Path to send the most recent pictures. It is intended to have this path synced with Dropbox pej.
 
-**mostrecentkbs** = 1500000000  # 1500000000 is 1,5Gb  # Amount of max bytes to send to the most recent picture path as destination. Set to 0 if you do not want to send any pictures there and send all the pictures to the librarymainpath.
+**mostrecentkbs** = 1500000000  # 1500000000 is 1,5Gb  # Amount of maximum bytes to send to the most recent pictures path. Set it to 0 if you do not want to send any pictures there and you just want to send all the pictures to the librarymainpath.
 
-**importtitlefromfilenames** = True  # Get a title from the filename and set it as title in the database. It only imports titles if the photo title at the Database is empty. The script discards useless data, such dates or titles made only by numbers.
+**importtitlefromfilenames** = True  # Fetch a title from the filename and set it as title in the database. It only imports titles if the photo title at the Database is empty. The script discards useless data, such dates or titles made only by numbers.
 
-**inserttitlesinfiles** = True  # Insert titles in files as metadata, you can insert or update your files with the database titles. This can be useful if you imported titles from filenames before, keep in mind that "importtitlefromfilenames" only updates the title at the Shotwell database, but not on image's file metadata. So this is a good choice if you want to extract the title from the filename and insert it as metadata into the imagefile.
+**inserttitlesinfiles** = True  # Insert titles in files as metadata, you can insert or update your files with the shotwell's database titles. It can be useful if you previously have imported titles from filenames. Keep in mind that "importtitlefromfilenames" only updates the title at the Shotwell database, but not on image's file metadata. So this is a good choice if you want to extract the title from the filename and insert it as metadata into the imagefile.
