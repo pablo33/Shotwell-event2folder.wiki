@@ -39,7 +39,7 @@ I've been using this script since ubuntu 14.04, and till now, ubuntu 16.10 with 
 ## How to run this script
 Just save the code and run it from the command line.
 
-`$python3 Shotwell-event2folder.py`
+`$python3 Shotwell_event2folder.py`
 
 The software will create the folder that are needed on the target library folder.
 It also generates a log file on the same folder from where it is run.
