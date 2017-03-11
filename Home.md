@@ -41,8 +41,8 @@ Just save the code and run it from the command line.
 
 `$python3 Shotwell_event2folder.py`
 
-The software will create the folder that are needed on the target library folder.
-It also generates a log file on the same folder from where it is run.
+The software will create the folders that are needed on the target folder library.
+It also generates a log file on the same place from where it is run.
 
 ## The configuration file.
 The first time the software is run, it creates a config file at your user directory called ~/.Shotwell-event2folder/Shotevent2folder_cfg.py  
