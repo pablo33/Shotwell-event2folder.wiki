@@ -19,6 +19,8 @@ This script do not allow command line input, so you must define your preferences
 
 **mostrecentkbs** = 1500000000  # 1500000000 is 1,5Gb  # Amount of maximum bytes to send to the most recent pictures path. Set it to 0 if you do not want to send any pictures there and you just want to send all the pictures to the librarymainpath.
 
+**morerecent_stars** = 3  # Filter pictures or videos by rating that are sent to the more recent pictures path as destination. The numeric values goes from -1 to 5. Use -1 to move all files or ignore this option (default). Use 0 to move all files that are not rejected.  
+
 **importtitlefromfilenames** = True  # Fetch a title from the filename and set it as title in the database. It only imports titles if the photo title at the Database is empty. The script discards useless data, such dates or titles made only by numbers.
 
 **inserttitlesinfiles** = True  # Insert titles in files as metadata, you can insert or update your files with the shotwell's database titles. It can be useful if you previously have imported titles from filenames. Keep in mind that "importtitlefromfilenames" only updates the title at the Shotwell database, but not on image's file metadata. So this is a good choice if you want to extract the title from the filename and insert it as metadata into the imagefile.
