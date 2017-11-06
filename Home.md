@@ -34,7 +34,7 @@ You can change the picture's date in Shotwell and reorganize the events, by runn
 ## Notes about the system  
 
 This is a python3 script written for ubuntu.
-I've been using this script since ubuntu 14.04, and till now, ubuntu 16.10 with Shotwell 0.18.0, 0.22.0 and 0.24.0.
+I've been using this script since ubuntu 14.04, and till now, ubuntu 17.10 with Shotwell 0.18.0, 0.22.0 and 0.24.0.
 
 ## How to run this script
 Just save the code and run it from the command line.
