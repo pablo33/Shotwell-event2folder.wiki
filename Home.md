@@ -10,7 +10,7 @@ One thing I missed from this software is the fact that I could not move easily t
 
 I also use Freevo 1.9 as my HTPC system and it works by pointing to a folder structure to retrieve photos, so freevo 1.9  browses the folders and gets their names.
 
-As you manage Shotwell, you can change file-titles, dates and, even rename events. This changes does not affect to the real filename nor the folder structure they are stored.
+As you manage Shotwell, you can change file-titles, dates and, even rename events. These changes don't affect the real filename nor the folder structure they are stored.
 
 I also wanted to have a little repository of the latest pictures on Dropbox, so as I said, it is difficult to select and move the correct portion of pictures without breaking shotwell's pointers or doing manual or extra imports or movements inside its pre-defined library-main-path.
 
