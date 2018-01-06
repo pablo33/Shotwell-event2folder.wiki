@@ -28,3 +28,17 @@ This script do not allow command line input, so you must define your preferences
 **daemonmode** = False  # When True, it keeps the script running and process Shotwell DataBase if it has changes since last execution. It dumps last script Execution's time on a hidden file at user config folder. You can force the execution by deleting this file. You can also stop and run again the script in daemon mode: It only process the shotwell database in case it has changes since lastExecution registered Time.
 
 **sleepseconds** = 120  # Number of seconds to sleep, until another check in daemon mode. Configure at your criteria. Recommended values are in range of 120~300. a 0 value will run the process once and then exit: this is useful if you want to configure this script to run every time you start your system, but you also want to process the shotwell database one time and if it have been changes since last script execution.
+
+
+***
+
+**Working on branch "convMovies":**  
+Now working on a new feature, so I think it could be nice converting some videos with elevated bitrates of data per second. I also wanted to insert a date metadata into the file and get everithing clean and manage with shotwell.  
+
+
+**conv_bitrate_kbs** = 1200  # Movies under this average bitrate will not be processed. The script checks the average bitrate by Mpixels of frame, so this parameter means that only will be processed videos with more than 1200Kb/s*Mpx . 1000 ~ 1200 is a nice Bitrate for good quality videos. Set it to 0 if you want to convert everything.
+
+**conv_flag** = 'some end name'  # Only convert .mov videos wich ends on this string. leave an empty string to convert all videos. It is one way to filter one video. if you want to convert only one video to make a test, and your file has a name "20171220-123028 MVI-5560.mov", just place an ending string of the filename as this parameter ( '5560' ). Leave this parameter empty if just want convert all the videos.  
+
+**conv_extension** = 'MOV'  # Filter video conversion to this kind of movies, leave an empty string to convert all file formats.  
+
