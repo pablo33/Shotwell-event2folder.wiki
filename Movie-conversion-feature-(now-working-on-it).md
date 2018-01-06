@@ -1,5 +1,6 @@
 **Working on branch "convMovies":**  
 Now working on a new feature, so I think it could be nice converting some videos with elevated bitrates of data per second. I also wanted to insert a date metadata into the movie file and get everything clean and managed with Shotwell. So here I go again.  
+You need ffmpeg installed on your system.  
 
 _How it works:_  
 The script selects a bunch of videos and process them with 'ffmpeg'. Everything is converted to a .mov file and videos are generated and placed besides the original video. New converted video is called as the original video plus _c.  
