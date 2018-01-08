@@ -17,4 +17,4 @@ As a new .mov video is generated, the date inserted at Shotwell's Database is pa
 Be carefully with conversions, you are about generate a new video-file with the help of 'ffmpeg', and only a date metadata is inserted. Video conversion is made with the defaults quality and codecs for .mov videos at ffmpeg config. (for me this is fine).  
 Start making a test with some video, by defining it at the configuration file (use the **conv_flag** parameter to select one file).  
   
-See wiki config page for more more information.  
+See [wiki config page](https://github.com/pablo33/Shotwell-event2folder/wiki/Shotwell-event2folder-config-file.) for more more information.  
