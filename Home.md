@@ -8,7 +8,7 @@ All the data are stored into a SQLite3 Data Base.
 
 One thing I missed from this software is the fact that I could not move easily the files from one place to another on the system, and the fact that I'm used to organize my library in a folder structure (../year/fulldate-event name/date - photoname.jpg ). Once a picture is imported, it remains on its place, even if you change its event or edit the date.
 
-I also use Freevo 1.9 as my HTPC system and it works by pointing to a folder structure to retrieve photos, so freevo 1.9  browses the folders and gets their names.
+I also use Kodi as my HTPC system and it works by pointing to a folder structure to retrieve photos, so Kodi  browses the folders and gets their names.
 
 As you manage Shotwell, you can change file-titles, dates and, even rename events. These changes don't affect the real filename nor the folder structure they are stored.
 
