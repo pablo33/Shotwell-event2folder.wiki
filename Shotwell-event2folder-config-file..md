@@ -33,9 +33,9 @@ This script do not allow command line input, so you must define your preferences
 ***
 
 **Working on branch "convMovies":**  
-Now working on a new feature, so I think it could be nice converting some videos with elevated bitrates of data per second. I also wanted to insert a date metadata into the file and get everything clean and manage with shotwell.  
+Now working on a new feature, so I think it could be nice converting some videos with elevated bitrates of data per second. I also wanted to insert a date metadata into the file and get everything clean and managed with shotwell.  
 
-**conv_mov** = False # Convert movies with ffmpeg to shrink their size. Set it to true if you want to use this functionality.  
+**conv_mov** = False # Convert movies with ffmpeg to shrink their size . Set it to true if you want to use this functionality.  
 
 **conv_bitrate_kbs** = 1200  # Movies under this average bitrate will not be processed. The script checks the bitrate average by square Mpixels, so this parameter means that only will be processed videos with more than 1200Kb/s*Mpx^2 . 1000 ~ 1200 is a nice Bitrate for good quality videos. Set it to 0 if you want to convert everything.
 
