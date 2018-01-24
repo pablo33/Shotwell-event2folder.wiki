@@ -10,9 +10,9 @@ After a successful conversion, a new entry is added at the database, Shotwell me
 You can find just converted videos in "Last import" at Shotwell's side menu, visualize them and check that everything it's ok. You can jump into video's event and see both videos, original video is now marked as 'rejected' (remember you can find your original videos marked as 'rejected').  
 
 **Notes:**  
-No one videos are deleted. Although you can delete original videos, now marked as 'rejected' (if you want to).  
-Failed conversions are marked by ending of the original video filename with _f.  
-As a new .mov video is generated, the date inserted at Shotwell's Database is passed as metadata to the movie, so you'll preserve the date of creation (the date inserted is what you can see at Shotwell, original video may no contain a creation date).  
+No one videos are deleted during the process. Originals are marked with a rejected flag.  
+Failed conversions are marked by naming the original video filename with an ending _f.  
+As a new .mov video is generated, the date inserted at Shotwell's Database is passed as metadata to the movie, so you'll preserve the date of creation.   
 
 Be carefully with conversions, you are about generate a new video-file with the help of 'ffmpeg', and only a date metadata is inserted. Video conversion is made with the defaults quality and codecs for .mov videos at ffmpeg config. (for me this is fine).  
 Start making a test with some video, by defining it at the configuration file (use the **conv_flag** parameter to select one file).  
