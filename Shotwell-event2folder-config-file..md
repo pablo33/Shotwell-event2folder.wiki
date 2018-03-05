@@ -39,7 +39,7 @@ Now working on a new feature, so I think it could be nice converting some videos
 
 **conv_bitrate_kbs** = 1200  # Movies under this average bitrate will not be processed. The script checks the bitrate average by square Mpixels, so this parameter means that only will be processed videos with more than 1200Kb/s*Mpx^2 . 1000 ~ 1200 is a nice Bitrate for good quality videos. Set it to 0 if you want to convert everything.
 
-**conv_flag** = 'some end name'  # Only convert .mov videos wich ends on this string. leave an empty string to convert all videos. It is one way to filter one video. if you want to convert only one video to make a test, and your file has a name "20171220-123028 MVI-5560.mov", just place an ending string of the filename as this parameter ( '5560' ). Leave this parameter empty if just want convert all the videos. This is not a wildcard, it just do a exact match at the end of the file-name to fetch videos.
+**conv_flag** = 'some end name'  # Only convert videos wich ends on this string. leave an empty string to convert all videos. It is a way to filter one video. if you want to convert only one video to make a test, and your file has a name "20171220-123028 MVI-5560.mov", just place an ending string of the filename as this parameter ( '5560' ). Leave this parameter empty if just want convert all the videos. This is not a wildcard, it just do a exact match at the end of the file-name to fetch videos.
 
-**conv_extension** = 'MOV'  # Filter video conversion to this kind of movies, leave an empty string to convert all file formats.  
+**conv_extension** = 'MOV'  # Filter video conversion to this kind of movies, leave an empty string to convert all file formats.   
 
