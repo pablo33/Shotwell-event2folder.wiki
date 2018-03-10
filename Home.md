@@ -12,7 +12,7 @@ I also use Kodi as my HTPC system and it works by pointing to a folder structure
 
 As you manage Shotwell, you can change file-titles, dates and, even rename events. These changes don't affect the real filename nor the folder structure they are stored.
 
-I also wanted to have a little repository of the latest pictures on Dropbox, so as I said, it is difficult to select and move the correct portion of pictures without breaking shotwell's pointers or doing manual or extra imports or movements inside its pre-defined library-main-path.
+I also wanted to have a little repository of the latest pictures on Dropbox, so as I said, it is difficult to select and move the correct portion of pictures without breaking shotwell's pointers or doing manual or extra imports or movements inside its pre-defined library-main-path.  
 
 If you use Shotwell to manage your pictures and videos, and you want to move your library or keep a structured library into an event-oriented way, this scrip is for you.
 
@@ -30,6 +30,8 @@ Included as an option, you can retrieve the photo's title from the filename. The
 "2006-06 The great beer party.jpg", the title of the photo in the database will be "The great beer party" and only imports titles if title at Shotwell database is empty.
 
 You can change the picture's date in Shotwell and reorganize the events, by running this script, the folder event's structure will get also reorganized and the full date identifiers starting at the files will be renamed.
+
+Included as an option, it can select a portion of video-files and process them with ffmpeg utility by compressing them to .mov format. This is useful if you want to convert videos in an standard or unified format. I historically had .3gp .avi .mkv .mp4 videos but now i have only .mov  videos with an optimized format and Bitrate, and even more with its date inserted as metadata.
 
 ## Notes about the system  
 
