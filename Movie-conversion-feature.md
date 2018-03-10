@@ -1,18 +1,17 @@
-**Working on branch "convMovies":**  
-Now working on a new feature, so I think it could be nice converting some videos with elevated bitrates of data per second. I also wanted to insert a date metadata into the movie file and get everything clean and managed with Shotwell. So here I go again.  
+I thought it could be nice converting some videos with elevated bitrates of data per second, insert a date metadata into the movie file and get everything clean and managed with Shotwell.  
 
-I'll use ffmpeg installed on my system to perform the video conversion.    
+The script use ffmpeg installed on the system to perform the video conversion.    
 
 _How it works:_  
-The script selects a bunch of videos and process them with 'ffmpeg'. Everything is converted into a .mov file and videos are generated and placed besides the original video (converted video is called as the original video plus _c).  
-After a successful conversion, a new entry is added at the database, Shotwell metadata is copied to the new converted entry of the video (Rating, event, tags and time). Original video entry is marked as 'Rejected'. (remember filter "All+rejected" on rating filter button to see rejected files after conversion)  
+The script selects a bunch of videos and process them with 'ffmpeg'. Everything is converted into a .mov file and generated videos are placed besides the original video (converted video is called as the original video plus _c).  
+After a successful conversion, a new entry is added at the database, Shotwell metadata is copied to the new converted entry of the video (Rating, event, tags and time). Original video entry is marked as 'Rejected'. (remember filter "All+rejected" on rating filter button to see rejected files after conversion).  
   
 You can find just converted videos in "Last import" at Shotwell's side menu, visualize them and check that everything it's ok. You can jump into video's event and see both videos, original video is now marked as 'rejected' (remember you can find your original videos marked as 'rejected').  
 
 **Notes:**  
-No one videos are deleted during the process. Originals are marked with a rejected flag.  
+No one videos are deleted during the process. Originals videos loose its ratings and are marked with a rejected flag.  
 Failed conversions are marked by naming the original video filename with an ending _f.  
-As a new .mov video is generated, the date at Shotwell's Database is passed as metadata to the movie, so you'll preserve/add the date of creation.   
+As a new .mov video is generated, the date at Shotwell's Database is passed as metadata to the file-movie, so you'll preserve/add the date of creation.   
 
 Be carefully with conversions, you are about generate a new video-file with the help of 'ffmpeg', and only a date metadata is inserted. Video conversion is made with the defaults quality and codecs for .mov videos at ffmpeg config. (for me this is fine).  
 Start making a test with some video, by defining it at the configuration file (use the **conv_flag** parameter to select one file).  
