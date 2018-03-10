@@ -29,17 +29,10 @@ This script do not allow command line input, so you must define your preferences
 
 **sleepseconds** = 120  # Number of seconds to sleep, until another check in daemon mode. Configure at your criteria. Recommended values are in range of 120~300. a 0 value will run the process once and then exit: this is useful if you want to configure this script to run every time you start your system, but you also want to process the shotwell database one time and if it have been changes since last script execution.
 
+**conv_mov** = False # Convert movies with ffmpeg to shrink their size and generate a .mov format. Set it to true if you want to use this functionality.  
 
-***
+**conv_bitrate_kbs** = 1200  # Movies under this average bitrate will not be processed. The script checks the bitrate average by square Mpixels of frame, so this parameter i.e. means that only will be processed videos with more than 1200Kb/s*Mpx^2 . 1000 ~ 1200 is a nice Bitrate for good quality videos. Set it to 0 if you want to convert process and convert everything to .mov format.
 
-**Working on branch "convMovies":**  
-Now working on a new feature, so I think it could be nice converting some videos with elevated bitrates of data per second. I also wanted to insert a date metadata into the file and get everything clean and managed with shotwell.  
+**conv_flag** = 'some end name'  # Only convert videos witch ends on this string. Leave an empty string to convert all videos. This is a way to filter one video. if you want to convert only one video to make a test, and your file has a name "20171220-123028 MVI-5560.mov", just place an ending string of the filename as this parameter ( '5560' ). Leave this parameter empty if just want convert all the videos. This parameter is not a wildcard, it just do a exact match at the end of the file-name to fetch videos.
 
-**conv_mov** = False # Convert movies with ffmpeg to shrink their size . Set it to true if you want to use this functionality.  
-
-**conv_bitrate_kbs** = 1200  # Movies under this average bitrate will not be processed. The script checks the bitrate average by square Mpixels, so this parameter means that only will be processed videos with more than 1200Kb/s*Mpx^2 . 1000 ~ 1200 is a nice Bitrate for good quality videos. Set it to 0 if you want to convert everything.
-
-**conv_flag** = 'some end name'  # Only convert videos wich ends on this string. leave an empty string to convert all videos. It is a way to filter one video. if you want to convert only one video to make a test, and your file has a name "20171220-123028 MVI-5560.mov", just place an ending string of the filename as this parameter ( '5560' ). Leave this parameter empty if just want convert all the videos. This is not a wildcard, it just do a exact match at the end of the file-name to fetch videos.
-
-**conv_extension** = 'MOV'  # Filter video conversion to this kind of movies, leave an empty string to convert all file formats.   
-
+**conv_extension** = 'MOV'  # Filter video conversion to this kind of movies. It selects only file movies from database witch defined extension. Leave an empty string to convert all file formats.   
