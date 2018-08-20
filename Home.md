@@ -36,7 +36,7 @@ Included as an option, it can select a portion of video-files and process them w
 ## Notes about the system  
 
 This is a python3 script written for ubuntu.
-I've been using this script since ubuntu 14.04, and till now, ubuntu 17.10 with Shotwell 0.18.0, 0.22.0 and 0.24.0.
+I've been using this script since ubuntu 14.04, and till now (see readme)
 
 ## How to run this script
 Just save the code and run it from the command line.
