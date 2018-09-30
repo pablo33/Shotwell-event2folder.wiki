@@ -36,3 +36,7 @@ This script do not allow command line input, so you must define your preferences
 **conv_flag** = 'some end name'  # Only convert videos which ends on this string. Leave an empty string to convert all videos. This is a way to filter one video. if you want to convert only one video to make a test, and your file has a name "20171220-123028 MVI-5560.mov", just place an ending string of the filename as this parameter ( '5560' ). Leave this parameter empty if just want convert all the videos. This parameter is not a wildcard, it just do a exact match at the end of the file-name to fetch videos.
 
 **conv_extension** = 'MOV'  # Filter video conversion to this kind of movies. It selects only file movies from database witch defined extension. Leave an empty string to convert all file formats.   
+
+**autodate** = False  # When True, it tries to auto-date _no date event_ photos. It will retrieve dates from filenames and add them to an existing event. A new event is created in case no event is found.  
+
+**assignstat** = False  # When True, it assigns a date from file system creation (stat). Always in case no valid date were found from the filename.  
