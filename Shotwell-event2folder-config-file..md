@@ -45,3 +45,5 @@ This file is located at: /home/your_user/.Shotwell-event2folder
 **autodate** = _False_  # When True, it tries to auto-date _no date event_ photos. It will retrieve dates from filenames and add them to an existing event. A new event is created in case no event is found or an ambiguity is found.  
 
 **assignstat** = _False_  # When True, it assigns filesystem file's creation's date (stat). Always in case no valid date were found from the filename.  
+
+**mintepoch** = '1998' # Minimun year, in order to fetch years from filenames.
