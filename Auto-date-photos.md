@@ -21,7 +21,7 @@ If no seconds is found, 00 seconds is assigned.
 So a year and a month has to be found in order to assign something.  
 
 ## How to assign the images to an existent event:
-The script searches for an unique event which contains images in the gap of +- 4hours. In case an unique event is found, it will be added to it. In other case, a new event will be created for the image.  
+The script searches for an unique event which contains images in the gap of +- 4hours. In case an unique event is found, images will be added to it. In other case, a new event will be created for the image.  
 
 
 ## Notes:
