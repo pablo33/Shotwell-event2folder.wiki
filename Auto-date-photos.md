@@ -11,7 +11,7 @@ Once a date found, it assigns the date at the database, and tries to add the ima
 * Searches for a year and month on the Path .../2016-03/....    It will get this year and month. (also with other separators [**- _   / : .**] even joined.  
 * Searches for a sequence of Year-month-day on the Path , works by the same way.  
 * The same thing using the filename.  .../2016-05-03 the great beer party.jpg retrieves the date.  
-* Finally it searches for a full-date identifier on the filename: ../2016-05-03 20:30:22 the great beer party.jpg retrieves the date. (also with other characters [**- _   / : .**] as separator and even joined.  
+* Finally it searches for a full-date identifier on the filename: ../2016-05-03 20:30:22 the great beer party.jpg retrieves the date and the time. (also with other characters [**- _   / : .**] as separator and even joined.  
 
 ## Defaults:
 If no day is found, 01 is assigned.  
