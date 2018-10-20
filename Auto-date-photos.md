@@ -24,6 +24,5 @@ So a year and a month has to be found in order to assign something.
 The script searches for an unique event which contains images in the gap of +- 4hours. In case an unique event is found, images will be added to it. In other case, a new event will be created for the image.  
 
 
-## Notes:
-For the moment, image metadata is not changed, the date found is written only on Shotwell's database.  
-
+## Insert found date as metadata into the image:
+The found date is inserted as metadata into the image (EXIF) if you have this option active in Shotwell's preferences.
