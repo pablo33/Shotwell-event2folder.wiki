@@ -8,7 +8,7 @@ Once a date found, it assigns the date at the database, and tries to add the ima
 * Searches for a valid years on the Path: ../2016/....  It will get _2016_ as year. (You can defina a minimum valid year for more date-accurate)  
 * Searches for a valid month on the Path: .../2016/03/...   It will get _march_ as month.  
 * Searches for a valid day on the Path: .../2016/03/05/...    It will get 5th as day.
-* Searches for a year and month on the Path .../2016-03/....    It will get this year and month. (also with other characters [**- _   / : .**] as separator and even joined.  
+* Searches for a year and month on the Path .../2016-03/....    It will get this year and month. (also with other separators [**- _   / : .**] even joined.  
 * Searches for a sequence of Year-month-day on the Path , works by the same way.  
 * The same thing using the filename.  .../2016-05-03 the great beer party.jpg retrieves the date.  
 * Finally it searches for a full-date identifier on the filename: ../2016-05-03 20:30:22 the great beer party.jpg retrieves the date. (also with other characters [**- _   / : .**] as separator and even joined.  
