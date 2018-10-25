@@ -4,7 +4,7 @@ The routine selects the _No event_ photos and videos and tries to find a date fr
 Once a date is found, it assigns the date at the database, and tries to add the image to an existent event.
 
 ## How retrieves the date:
-* It searches for a valid years on the Path: ../2016/....  It will get _2016_ as year. (You can define a minimum valid year for more date-accurate)  
+* It searches for valid years on the Path: ../2016/....  It will get _2016_ as year. (You can define a minimum valid year for more date-accurate)  
 * It searches for a valid month on the Path: .../2016/03/...   It will get _march_ as month.  
 * It searches for a valid day on the Path: .../2016/03/05/...    It will get 5th as day.
 * It searches for a year and month on the Path .../2016-03/....    It will get this year and month. (also with other separators [**- _   / : .**] even joined.  
