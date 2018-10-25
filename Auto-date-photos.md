@@ -1,8 +1,7 @@
 # Auto-date Photos.
-This option is beign developed at master branch.
 
 The routine selects the _No event_ photos and videos and tries to find a date from the file name and paths.
-Once a date found, it assigns the date at the database, and tries to add the image to an existent event.
+Once a date is found, it assigns the date at the database, and tries to add the image to an existent event.
 
 ## How retrieves the date:
 * Searches for a valid years on the Path: ../2016/....  It will get _2016_ as year. (You can defina a minimum valid year for more date-accurate)  
