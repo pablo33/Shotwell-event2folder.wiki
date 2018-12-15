@@ -36,7 +36,7 @@ This file is located at: /home/your_user/.Shotwell-event2folder
 
 **conv_mov** = _False_ # Convert movies with ffmpeg to shrink their size and generate a .mov format. Set it to true if you want to use this functionality.  
 
-**conv_bitrate_kbs** = _1200_  # Movies under this average bitrate will not be processed. The script checks the bitrate average by square Mpixels of frame, so this parameter i.e. means that only will be processed videos with more than 1200Kb/s*Mpx^2 . 1000 ~ 1200 is a nice Bitrate for good quality videos. Set it to 0 if you want to convert process and convert everything to .mov format.
+**conv_bitrate_kbs** = _1200_  # Movies under this average bitrate will not be processed. The script checks the bitrate average by square Mpixels of frame, so this parameter means that only will process videos with more than 1200Kb/s*Mpx^2 . 1000 ~ 1200 is a nice Bitrate for good quality videos. Set it to 0 if you want to process and convert everything to .mov format.
 
 **conv_flag** = '_some end name_'  # Only convert videos which ends on this string. Leave an empty string to convert all videos. This is a way to filter one video. if you want to convert only one video to make a test, and your file has a name "20171220-123028 MVI-5560.mov", just place an ending string of the filename as this parameter ( '5560' ). Leave this parameter empty if you just want convert all the videos. This parameter is not a wildcard, it just do an exact match at the end of the file-name to fetch videos.
 
