@@ -1,6 +1,6 @@
 I thought it could be nice converting some videos with elevated bitrates of data per second, insert a date metadata into the movie file and get everything clean and managed with Shotwell.  
 
-The script use ffmpeg installed on the system to perform the video conversion.    
+The script uses ffmpeg installed on the system to perform the video conversion.    
 
 _How it works:_  
 The script selects a bunch of videos and process them with 'ffmpeg'. Everything is converted into a .mov file and generated videos are placed besides the original video (converted video is called as the original video plus _c).  
