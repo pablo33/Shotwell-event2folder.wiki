@@ -34,3 +34,22 @@ If the image is already into an existent event and it could be dated by itself: 
 
 ## Insert found date as metadata into the image:
 The found date is inserted as metadata into the image (EXIF) if you have this option active in Shotwell's preferences.(only works for .jpg files)  
+
+## Months on other languages:  
+You can set your own words for the months, just hack the code and add new words following the structure.  
+You can also send me your added words to update the base code.  
+
+`monthsdict = {`  
+`"01" : ("enero", "ene", "juanuary", "jan"),`  
+`"02" : ("febrero", "feb", "february"),`  
+`"03" : ("marzo", "mar", "march"),`  
+`"04" : ("abril", "abr", "april", "apr"),`  
+`"05" : ("mayo", "may","may"),`  
+`"06" : ("junio", "jun", "june"),`  
+`"07" : ("julio", "jul", "july"),`  
+`"08" : ("agosto", "ago", "agost"),`  
+`"09" : ("septiembre", "sep", "set","september"),`  
+`"10" : ("octubre", "oct", "october"),`  
+`"11" : ("noviembre", "nov", "november"),`  
+`"12" : ("diciembre", "dic", "december", "dec"),`  
+`}  # Months word dict.`  
