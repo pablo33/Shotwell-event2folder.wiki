@@ -38,7 +38,7 @@ Included as an option, it can auto-date the "no date" event images. It retrieves
 
 ## Notes about the system  
 
-This is a python3 script written for ubuntu.
+This is a python3 script written for linux.
 I've been using this script since ubuntu 14.04, and till now (see readme)
 
 ## How to run this script
