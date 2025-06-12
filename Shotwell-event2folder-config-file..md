@@ -32,7 +32,7 @@ This file is located at: /home/your_user/.Shotwell-event2folder
 
 **librarymostrecentpath** =  "_/home/user/Dropbox/mostrecent/_ or somewhere else"  # Path to send the most recent pictures. It is intended to have this path synced with Dropbox pej.  
 
-**mostrecentkbs** = _1500000000_  # 1500000000 is 1,5Gb  # Amount of maximum bytes to send to the most recent pictures path. Set it to 0 if you do not want to send any pictures there and you just want to send all the pictures to the librarymainpath.  
+**mostrecentkbs** = _0_  # 1500000000 is 1,5Gb  # Amount of maximum bytes to send to the most recent pictures path. Set it to 0 if you do not want to send any pictures there and you just want to send all the pictures to the librarymainpath.  
 
 **morerecent_stars** = _3_  # Filter pictures or videos by rating that are sent to the more recent pictures path as destination. The numeric values goes from -1 to 5. Use -1 to move all files or ignore this option (default). Use 0 to move all files that are not rejected.  
 
