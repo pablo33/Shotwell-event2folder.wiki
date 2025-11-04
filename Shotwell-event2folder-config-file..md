@@ -44,7 +44,7 @@ This file is located at: /home/your_user/.Shotwell-event2folder
 
 **conv_extension** = '_3gp_'  # Filter video conversion to this kind of movies. It selects only file movies from database with a defined extension. Leave an empty string to convert all kind of file formats.   
 
-**fix_missingvideos** = _False_, # Fix missing videos in Shotwell database by scanning the library path for video files not present in the database. Shotwell can re-scan image-files in its main library-path, but it does not for the videofiles. With this option The script will move missed videos in Shotwell that are in the main library-path to the place that it is expected to be; so Shotwell will find them on a new run. The script checks video file name and md5 hash.
+**fix_missingvideos** = _False_ # Fix missing videos in Shotwell database by scanning the library path for video files not present in the database. Shotwell can re-scan image-files in its main library-path, but it does not for the videofiles. With this option The script will move missed videos in Shotwell that are in the main library-path to the place that it is expected to be; so Shotwell will find them on a new run. The script checks video file name and md5 hash.
 
 
 **daemonmode** = _False_  # When True, it keeps the script running and process Shotwell DataBase if it has changes since last execution. It dumps last script Execution's time on a hidden file at user config folder. You can force the execution by deleting this file. You can also stop and run again the script in daemon mode: It only process the shotwell database in case it has changes since lastExecution registered Time.  
